@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f53b8;
+  --color-background-light: #f6f7f8;
+}
+
+@layer base {
+  body {
+    @apply font-['Manrope'] bg-background-light text-slate-800;
+  }
+}
